@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "MID0001",
+    "medicine_name": "SalmeterolPlus",
+    "drug_name": "Salmeterol",
+    "form": "Capsule",
+    "manufacturer": "MediLife",
+    "cost": 475.44
+  },
+  {
+    "id": "MID0002",
+    "medicine_name": "FluconazoleMax",
+    "drug_name": "Fluconazole",
+    "form": "Syrup",
+    "manufacturer": "Nova Health",
+    "cost": 69.51
+  },
+  {
+    "id": "MID0003",
+    "medicine_name": "Metformin SR",
+    "drug_name": "Metformin",
+    "form": "Powder",
+    "manufacturer": "MediLife",
+    "cost": 402.45
+  },
+  {
+    "id": "MID0004",
+    "medicine_name": "Fluconazole ER",
+    "drug_name": "Fluconazole",
+    "form": "Drops",
+    "manufacturer": "Veridian Pharma",
+    "cost": 440.14
+  },
+  {
+    "id": "MID0005",
+    "medicine_name": "Tiotropium 250",
+    "drug_name": "Tiotropium",
+    "form": "Drops",
+    "manufacturer": "CureGen",
+    "cost": 284.65
+  },
+  {
+    "id": "MID0006",
+    "medicine_name": "DiclofenacAdvance",
+    "drug_name": "Diclofenac",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 256.12
+  },
+  {
+    "id": "MID0007",
+    "medicine_name": "AlbuterolCare",
+    "drug_name": "Albuterol",
+    "form": "Syrup",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 483.81
+  },
+  {
+    "id": "MID0008",
+    "medicine_name": "Amlodipine MD",
+    "drug_name": "Amlodipine",
+    "form": "Capsule",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 77.37
+  },
+  {
+    "id": "MID0009",
+    "medicine_name": "NaproxenPlus",
+    "drug_name": "Naproxen",
+    "form": "Cream",
+    "manufacturer": "Nova Health",
+    "cost": 265.54
+  },
+  {
+    "id": "MID0010",
+    "medicine_name": "Azithromycin MD",
+    "drug_name": "Azithromycin",
+    "form": "Serum",
+    "manufacturer": "Healix",
+    "cost": 230.73
+  },
+  {
+    "id": "MID0011",
+    "medicine_name": "Sitagliptin SR",
+    "drug_name": "Sitagliptin",
+    "form": "Injection",
+    "manufacturer": "Acme Pharma",
+    "cost": 358.74
+  },
+  {
+    "id": "MID0012",
+    "medicine_name": "BudesonideFlex",
+    "drug_name": "Budesonide",
+    "form": "Lotion",
+    "manufacturer": "MediLife",
+    "cost": 270.62
+  },
+  {
+    "id": "MID0013",
+    "medicine_name": "Amlodipine MD",
+    "drug_name": "Amlodipine",
+    "form": "Serum",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 459.37
+  },
+  {
+    "id": "MID0014",
+    "medicine_name": "Losartan XT",
+    "drug_name": "Losartan",
+    "form": "Injection",
+    "manufacturer": "Veridian Pharma",
+    "cost": 83.07
+  },
+  {
+    "id": "MID0015",
+    "medicine_name": "MupirocinMax",
+    "drug_name": "Mupirocin",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs",
+    "cost": 86.36
+  },
+  {
+    "id": "MID0016",
+    "medicine_name": "Carbamazepine XT",
+    "drug_name": "Carbamazepine",
+    "form": "Lotion",
+    "manufacturer": "Healix",
+    "cost": 323.73
+  },
+  {
+    "id": "MID0017",
+    "medicine_name": "NeomycinCare",
+    "drug_name": "Neomycin",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma",
+    "cost": 79.56
+  },
+  {
+    "id": "MID0018",
+    "medicine_name": "Fluconazole SR",
+    "drug_name": "Fluconazole",
+    "form": "Tablet",
+    "manufacturer": "MediLife",
+    "cost": 173.76
+  },
+  {
+    "id": "MID0019",
+    "medicine_name": "ValacyclovirCare",
+    "drug_name": "Valacyclovir",
+    "form": "Injection",
+    "manufacturer": "GlobalMed",
+    "cost": 334.88
+  },
+  {
+    "id": "MID0020",
+    "medicine_name": "Tiotropium ER",
+    "drug_name": "Tiotropium",
+    "form": "Ointment",
+    "manufacturer": "Veridian Pharma",
+    "cost": 296.76
+  },
+  {
+    "id": "MID0021",
+    "medicine_name": "ClarithromycinFlex",
+    "drug_name": "Clarithromycin",
+    "form": "Drops",
+    "manufacturer": "GlobalMed",
+    "cost": 196.33
+  },
+  {
+    "id": "MID0022",
+    "medicine_name": "Metronidazole ER",
+    "drug_name": "Metronidazole",
+    "form": "Serum",
+    "manufacturer": "Nova Health",
+    "cost": 497.58
+  },
+  {
+    "id": "MID0023",
+    "medicine_name": "SpironolactonePlus",
+    "drug_name": "Spironolactone",
+    "form": "Capsule",
+    "manufacturer": "Wellness Labs",
+    "cost": 288.75
+  },
+  {
+    "id": "MID0024",
+    "medicine_name": "Salmeterol 500",
+    "drug_name": "Salmeterol",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed",
+    "cost": 254.17
+  },
+  {
+    "id": "MID0025",
+    "medicine_name": "Naproxen 250",
+    "drug_name": "Naproxen",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma",
+    "cost": 322.44
+  },
+  {
+    "id": "MID0026",
+    "medicine_name": "MupirocinOne",
+    "drug_name": "Mupirocin",
+    "form": "Capsule",
+    "manufacturer": "Healix",
+    "cost": 94.63
+  },
+  {
+    "id": "MID0027",
+    "medicine_name": "Levothyroxine 500",
+    "drug_name": "Levothyroxine",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma",
+    "cost": 365.8
+  },
+  {
+    "id": "MID0028",
+    "medicine_name": "KetoconazoleOne",
+    "drug_name": "Ketoconazole",
+    "form": "Cream",
+    "manufacturer": "Nova Health",
+    "cost": 433.76
+  },
+  {
+    "id": "MID0029",
+    "medicine_name": "AmlodipineFlex",
+    "drug_name": "Amlodipine",
+    "form": "Patch",
+    "manufacturer": "Nova Health",
+    "cost": 342.91
+  },
+  {
+    "id": "MID0030",
+    "medicine_name": "Naproxen ER",
+    "drug_name": "Naproxen",
+    "form": "Lotion",
+    "manufacturer": "Nova Health",
+    "cost": 396.03
+  },
+  {
+    "id": "MID0031",
+    "medicine_name": "Bacitracin 500",
+    "drug_name": "Bacitracin",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma",
+    "cost": 374.38
+  },
+  {
+    "id": "MID0032",
+    "medicine_name": "Azithromycin ER",
+    "drug_name": "Azithromycin",
+    "form": "Injection",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 146.76
+  },
+  {
+    "id": "MID0033",
+    "medicine_name": "MetforminPro",
+    "drug_name": "Metformin",
+    "form": "Capsule",
+    "manufacturer": "Nova Health",
+    "cost": 253.2
+  },
+  {
+    "id": "MID0034",
+    "medicine_name": "BacitracinAdvance",
+    "drug_name": "Bacitracin",
+    "form": "Syrup",
+    "manufacturer": "Nova Health",
+    "cost": 152.82
+  },
+  {
+    "id": "MID0035",
+    "medicine_name": "LosartanOne",
+    "drug_name": "Losartan",
+    "form": "Cream",
+    "manufacturer": "GlobalMed",
+    "cost": 202.52
+  },
+  {
+    "id": "MID0036",
+    "medicine_name": "PrednisoneCare",
+    "drug_name": "Prednisone",
+    "form": "Drops",
+    "manufacturer": "GlobalMed",
+    "cost": 254.07
+  },
+  {
+    "id": "MID0037",
+    "medicine_name": "Budesonide 250",
+    "drug_name": "Budesonide",
+    "form": "Patch",
+    "manufacturer": "Sunrise Labs",
+    "cost": 237.2
+  },
+  {
+    "id": "MID0038",
+    "medicine_name": "Azithromycin SR",
+    "drug_name": "Azithromycin",
+    "form": "Lotion",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 92.79
+  },
+  {
+    "id": "MID0039",
+    "medicine_name": "Clarithromycin SR",
+    "drug_name": "Clarithromycin",
+    "form": "Lotion",
+    "manufacturer": "Veridian Pharma",
+    "cost": 242.04
+  },
+  {
+    "id": "MID0040",
+    "medicine_name": "Salmeterol SR",
+    "drug_name": "Salmeterol",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 349.3
+  },
+  {
+    "id": "MID0041",
+    "medicine_name": "Omeprazole 500",
+    "drug_name": "Omeprazole",
+    "form": "Drops",
+    "manufacturer": "MediLife",
+    "cost": 218.44
+  },
+  {
+    "id": "MID0042",
+    "medicine_name": "Carbamazepine ER",
+    "drug_name": "Carbamazepine",
+    "form": "Syrup",
+    "manufacturer": "Sunrise Labs",
+    "cost": 118.69
+  },
+  {
+    "id": "MID0043",
+    "medicine_name": "Diclofenac Plus",
+    "drug_name": "Diclofenac",
+    "form": "Serum",
+    "manufacturer": "GlobalMed",
+    "cost": 465.34
+  },
+  {
+    "id": "MID0044",
+    "medicine_name": "Gabapentin Plus",
+    "drug_name": "Gabapentin",
+    "form": "Serum",
+    "manufacturer": "Acme Pharma",
+    "cost": 80.21
+  },
+  {
+    "id": "MID0045",
+    "medicine_name": "Mupirocin Plus",
+    "drug_name": "Mupirocin",
+    "form": "Patch",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 424.3
+  },
+  {
+    "id": "MID0046",
+    "medicine_name": "Diclofenac 250",
+    "drug_name": "Diclofenac",
+    "form": "Capsule",
+    "manufacturer": "Sunrise Labs",
+    "cost": 91.95
+  },
+  {
+    "id": "MID0047",
+    "medicine_name": "Atorvastatin ER",
+    "drug_name": "Atorvastatin",
+    "form": "Serum",
+    "manufacturer": "HealthCorp",
+    "cost": 93.45
+  },
+  {
+    "id": "MID0048",
+    "medicine_name": "Nitroglycerin 250",
+    "drug_name": "Nitroglycerin",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma",
+    "cost": 382.46
+  },
+  {
+    "id": "MID0049",
+    "medicine_name": "Metformin 500",
+    "drug_name": "Metformin",
+    "form": "Lotion",
+    "manufacturer": "MediLife",
+    "cost": 415.3
+  },
+  {
+    "id": "MID0050",
+    "medicine_name": "Montelukast 500",
+    "drug_name": "Montelukast",
+    "form": "Tablet",
+    "manufacturer": "CureGen",
+    "cost": 300.37
+  },
+  {
+    "id": "MID0051",
+    "medicine_name": "Erythromycin Plus",
+    "drug_name": "Erythromycin",
+    "form": "Ointment",
+    "manufacturer": "Nova Health",
+    "cost": 313.91
+  },
+  {
+    "id": "MID0052",
+    "medicine_name": "Budesonide ER",
+    "drug_name": "Budesonide",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma",
+    "cost": 302.71
+  },
+  {
+    "id": "MID0053",
+    "medicine_name": "MetronidazolePlus",
+    "drug_name": "Metronidazole",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma",
+    "cost": 198.34
+  },
+  {
+    "id": "MID0054",
+    "medicine_name": "Cetirizine MD",
+    "drug_name": "Cetirizine",
+    "form": "Powder",
+    "manufacturer": "Nova Health",
+    "cost": 105.0
+  },
+  {
+    "id": "MID0055",
+    "medicine_name": "Losartan ER",
+    "drug_name": "Losartan",
+    "form": "Tablet",
+    "manufacturer": "HealthCorp",
+    "cost": 209.12
+  },
+  {
+    "id": "MID0056",
+    "medicine_name": "Naproxen 250",
+    "drug_name": "Naproxen",
+    "form": "Capsule",
+    "manufacturer": "MediLife",
+    "cost": 349.4
+  },
+  {
+    "id": "MID0057",
+    "medicine_name": "MetronidazolePlus",
+    "drug_name": "Metronidazole",
+    "form": "Powder",
+    "manufacturer": "GlobalMed",
+    "cost": 387.63
+  },
+  {
+    "id": "MID0058",
+    "medicine_name": "Budesonide XT",
+    "drug_name": "Budesonide",
+    "form": "Powder",
+    "manufacturer": "MediLife",
+    "cost": 440.64
+  },
+  {
+    "id": "MID0059",
+    "medicine_name": "Budesonide ER",
+    "drug_name": "Budesonide",
+    "form": "Injection",
+    "manufacturer": "Healix",
+    "cost": 374.48
+  },
+  {
+    "id": "MID0060",
+    "medicine_name": "Tiotropium MD",
+    "drug_name": "Tiotropium",
+    "form": "Cream",
+    "manufacturer": "HealthCorp",
+    "cost": 485.78
+  },
+  {
+    "id": "MID0061",
+    "medicine_name": "ParacetamolSafe",
+    "drug_name": "Paracetamol",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp",
+    "cost": 320.18
+  },
+  {
+    "id": "MID0062",
+    "medicine_name": "Omeprazole ER",
+    "drug_name": "Omeprazole",
+    "form": "Drops",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 208.24
+  },
+  {
+    "id": "MID0063",
+    "medicine_name": "Omeprazole 500",
+    "drug_name": "Omeprazole",
+    "form": "Lotion",
+    "manufacturer": "Nova Health",
+    "cost": 310.06
+  },
+  {
+    "id": "MID0064",
+    "medicine_name": "BenzocaineSafe",
+    "drug_name": "Benzocaine",
+    "form": "Cream",
+    "manufacturer": "Healix",
+    "cost": 145.73
+  },
+  {
+    "id": "MID0065",
+    "medicine_name": "Propranolol Plus",
+    "drug_name": "Propranolol",
+    "form": "Tablet",
+    "manufacturer": "HealthCorp",
+    "cost": 345.53
+  },
+  {
+    "id": "MID0066",
+    "medicine_name": "AtorvastatinMax",
+    "drug_name": "Atorvastatin",
+    "form": "Cream",
+    "manufacturer": "Veridian Pharma",
+    "cost": 150.91
+  },
+  {
+    "id": "MID0067",
+    "medicine_name": "Clarithromycin ER",
+    "drug_name": "Clarithromycin",
+    "form": "Syrup",
+    "manufacturer": "Veridian Pharma",
+    "cost": 98.7
+  },
+  {
+    "id": "MID0068",
+    "medicine_name": "Levothyroxine XT",
+    "drug_name": "Levothyroxine",
+    "form": "Lotion",
+    "manufacturer": "Acme Pharma",
+    "cost": 430.42
+  },
+  {
+    "id": "MID0069",
+    "medicine_name": "MetforminSoft",
+    "drug_name": "Metformin",
+    "form": "Patch",
+    "manufacturer": "Acme Pharma",
+    "cost": 215.4
+  },
+  {
+    "id": "MID0070",
+    "medicine_name": "ParacetamolAdvance",
+    "drug_name": "Paracetamol",
+    "form": "Injection",
+    "manufacturer": "CureGen",
+    "cost": 393.17
+  },
+  {
+    "id": "MID0071",
+    "medicine_name": "LosartanOne",
+    "drug_name": "Losartan",
+    "form": "Ointment",
+    "manufacturer": "Nova Health",
+    "cost": 308.35
+  },
+  {
+    "id": "MID0072",
+    "medicine_name": "ParacetamolMax",
+    "drug_name": "Paracetamol",
+    "form": "Capsule",
+    "manufacturer": "Veridian Pharma",
+    "cost": 413.25
+  },
+  {
+    "id": "MID0073",
+    "medicine_name": "SimvastatinPlus",
+    "drug_name": "Simvastatin",
+    "form": "Drops",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 430.32
+  },
+  {
+    "id": "MID0074",
+    "medicine_name": "Clarithromycin XT",
+    "drug_name": "Clarithromycin",
+    "form": "Syrup",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 488.55
+  },
+  {
+    "id": "MID0075",
+    "medicine_name": "Erythromycin ER",
+    "drug_name": "Erythromycin",
+    "form": "Tablet",
+    "manufacturer": "Healix",
+    "cost": 418.29
+  },
+  {
+    "id": "MID0076",
+    "medicine_name": "AmlodipineOne",
+    "drug_name": "Amlodipine",
+    "form": "Injection",
+    "manufacturer": "GlobalMed",
+    "cost": 326.11
+  },
+  {
+    "id": "MID0077",
+    "medicine_name": "SitagliptinCare",
+    "drug_name": "Sitagliptin",
+    "form": "Syrup",
+    "manufacturer": "Wellness Labs",
+    "cost": 339.21
+  },
+  {
+    "id": "MID0078",
+    "medicine_name": "TramadolAdvance",
+    "drug_name": "Tramadol",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 61.81
+  },
+  {
+    "id": "MID0079",
+    "medicine_name": "Erythromycin MD",
+    "drug_name": "Erythromycin",
+    "form": "Serum",
+    "manufacturer": "Veridian Pharma",
+    "cost": 468.09
+  },
+  {
+    "id": "MID0080",
+    "medicine_name": "AmlodipinePlus",
+    "drug_name": "Amlodipine",
+    "form": "Serum",
+    "manufacturer": "MediLife",
+    "cost": 423.26
+  },
+  {
+    "id": "MID0081",
+    "medicine_name": "Clopidogrel MD",
+    "drug_name": "Clopidogrel",
+    "form": "Ointment",
+    "manufacturer": "MediLife",
+    "cost": 170.35
+  },
+  {
+    "id": "MID0082",
+    "medicine_name": "Fluconazole XT",
+    "drug_name": "Fluconazole",
+    "form": "Tablet",
+    "manufacturer": "HealthCorp",
+    "cost": 131.19
+  },
+  {
+    "id": "MID0083",
+    "medicine_name": "BacitracinRapid",
+    "drug_name": "Bacitracin",
+    "form": "Cream",
+    "manufacturer": "GlobalMed",
+    "cost": 366.21
+  },
+  {
+    "id": "MID0084",
+    "medicine_name": "MupirocinRapid",
+    "drug_name": "Mupirocin",
+    "form": "Drops",
+    "manufacturer": "HealthCorp",
+    "cost": 189.04
+  },
+  {
+    "id": "MID0085",
+    "medicine_name": "DoxycyclineSafe",
+    "drug_name": "Doxycycline",
+    "form": "Syrup",
+    "manufacturer": "CureGen",
+    "cost": 202.92
+  },
+  {
+    "id": "MID0086",
+    "medicine_name": "Ibuprofen Plus",
+    "drug_name": "Ibuprofen",
+    "form": "Capsule",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 52.75
+  },
+  {
+    "id": "MID0087",
+    "medicine_name": "Hydrochlorothiazide 250",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Powder",
+    "manufacturer": "MediLife",
+    "cost": 441.44
+  },
+  {
+    "id": "MID0088",
+    "medicine_name": "Doxycycline MD",
+    "drug_name": "Doxycycline",
+    "form": "Tablet",
+    "manufacturer": "Nova Health",
+    "cost": 304.84
+  },
+  {
+    "id": "MID0089",
+    "medicine_name": "Mupirocin SR",
+    "drug_name": "Mupirocin",
+    "form": "Patch",
+    "manufacturer": "Healix",
+    "cost": 230.35
+  },
+  {
+    "id": "MID0090",
+    "medicine_name": "LevothyroxineRapid",
+    "drug_name": "Levothyroxine",
+    "form": "Powder",
+    "manufacturer": "HealthCorp",
+    "cost": 113.84
+  },
+  {
+    "id": "MID0091",
+    "medicine_name": "Ketoconazole 500",
+    "drug_name": "Ketoconazole",
+    "form": "Cream",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 334.93
+  },
+  {
+    "id": "MID0092",
+    "medicine_name": "Montelukast 500",
+    "drug_name": "Montelukast",
+    "form": "Cream",
+    "manufacturer": "Healix",
+    "cost": 63.8
+  },
+  {
+    "id": "MID0093",
+    "medicine_name": "EscitalopramAdvance",
+    "drug_name": "Escitalopram",
+    "form": "Patch",
+    "manufacturer": "CureGen",
+    "cost": 385.75
+  },
+  {
+    "id": "MID0094",
+    "medicine_name": "Montelukast ER",
+    "drug_name": "Montelukast",
+    "form": "Drops",
+    "manufacturer": "GlobalMed",
+    "cost": 146.81
+  },
+  {
+    "id": "MID0095",
+    "medicine_name": "ErythromycinSafe",
+    "drug_name": "Erythromycin",
+    "form": "Powder",
+    "manufacturer": "Sunrise Labs",
+    "cost": 238.92
+  },
+  {
+    "id": "MID0096",
+    "medicine_name": "Nitroglycerin MD",
+    "drug_name": "Nitroglycerin",
+    "form": "Ointment",
+    "manufacturer": "Veridian Pharma",
+    "cost": 203.4
+  },
+  {
+    "id": "MID0097",
+    "medicine_name": "Losartan Plus",
+    "drug_name": "Losartan",
+    "form": "Patch",
+    "manufacturer": "Healix",
+    "cost": 216.52
+  },
+  {
+    "id": "MID0098",
+    "medicine_name": "SitagliptinMax",
+    "drug_name": "Sitagliptin",
+    "form": "Injection",
+    "manufacturer": "MediLife",
+    "cost": 374.72
+  },
+  {
+    "id": "MID0099",
+    "medicine_name": "MupirocinCare",
+    "drug_name": "Mupirocin",
+    "form": "Cream",
+    "manufacturer": "Wellness Labs",
+    "cost": 399.58
+  },
+  {
+    "id": "MID0100",
+    "medicine_name": "AmoxicillinCare",
+    "drug_name": "Amoxicillin",
+    "form": "Tablet",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 305.42
+  },
+  {
+    "id": "MID0101",
+    "medicine_name": "Bacitracin Plus",
+    "drug_name": "Bacitracin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 88.23
+  },
+  {
+    "id": "MID0102",
+    "medicine_name": "Clopidogrel ER",
+    "drug_name": "Clopidogrel",
+    "form": "Serum",
+    "manufacturer": "Healix",
+    "cost": 73.67
+  },
+  {
+    "id": "MID0103",
+    "medicine_name": "NeomycinMax",
+    "drug_name": "Neomycin",
+    "form": "Tablet",
+    "manufacturer": "MediLife",
+    "cost": 120.83
+  },
+  {
+    "id": "MID0104",
+    "medicine_name": "Lisinopril ER",
+    "drug_name": "Lisinopril",
+    "form": "Drops",
+    "manufacturer": "HealthCorp",
+    "cost": 328.03
+  },
+  {
+    "id": "MID0105",
+    "medicine_name": "AllopurinolPro",
+    "drug_name": "Allopurinol",
+    "form": "Syrup",
+    "manufacturer": "Nova Health",
+    "cost": 353.29
+  },
+  {
+    "id": "MID0106",
+    "medicine_name": "NaproxenPro",
+    "drug_name": "Naproxen",
+    "form": "Injection",
+    "manufacturer": "Veridian Pharma",
+    "cost": 172.45
+  },
+  {
+    "id": "MID0107",
+    "medicine_name": "Enalapril ER",
+    "drug_name": "Enalapril",
+    "form": "Serum",
+    "manufacturer": "Veridian Pharma",
+    "cost": 347.87
+  },
+  {
+    "id": "MID0108",
+    "medicine_name": "FurosemideFlex",
+    "drug_name": "Furosemide",
+    "form": "Ointment",
+    "manufacturer": "Healix",
+    "cost": 268.55
+  },
+  {
+    "id": "MID0109",
+    "medicine_name": "AlbuterolPro",
+    "drug_name": "Albuterol",
+    "form": "Drops",
+    "manufacturer": "CureGen",
+    "cost": 248.92
+  },
+  {
+    "id": "MID0110",
+    "medicine_name": "Nitroglycerin XT",
+    "drug_name": "Nitroglycerin",
+    "form": "Capsule",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 172.93
+  },
+  {
+    "id": "MID0111",
+    "medicine_name": "Carbamazepine 500",
+    "drug_name": "Carbamazepine",
+    "form": "Capsule",
+    "manufacturer": "Veridian Pharma",
+    "cost": 389.72
+  },
+  {
+    "id": "MID0112",
+    "medicine_name": "Simvastatin XT",
+    "drug_name": "Simvastatin",
+    "form": "Lotion",
+    "manufacturer": "Nova Health",
+    "cost": 101.22
+  },
+  {
+    "id": "MID0113",
+    "medicine_name": "Allopurinol 500",
+    "drug_name": "Allopurinol",
+    "form": "Serum",
+    "manufacturer": "GlobalMed",
+    "cost": 243.46
+  },
+  {
+    "id": "MID0114",
+    "medicine_name": "BacitracinPlus",
+    "drug_name": "Bacitracin",
+    "form": "Powder",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 177.46
+  },
+  {
+    "id": "MID0115",
+    "medicine_name": "EscitalopramPlus",
+    "drug_name": "Escitalopram",
+    "form": "Ointment",
+    "manufacturer": "CureGen",
+    "cost": 355.32
+  },
+  {
+    "id": "MID0116",
+    "medicine_name": "Hydrocortisone Plus",
+    "drug_name": "Hydrocortisone",
+    "form": "Serum",
+    "manufacturer": "Nova Health",
+    "cost": 268.98
+  },
+  {
+    "id": "MID0117",
+    "medicine_name": "Diclofenac XT",
+    "drug_name": "Diclofenac",
+    "form": "Powder",
+    "manufacturer": "GlobalMed",
+    "cost": 350.21
+  },
+  {
+    "id": "MID0118",
+    "medicine_name": "Spironolactone Plus",
+    "drug_name": "Spironolactone",
+    "form": "Tablet",
+    "manufacturer": "GlobalMed",
+    "cost": 70.44
+  },
+  {
+    "id": "MID0119",
+    "medicine_name": "KetoconazolePro",
+    "drug_name": "Ketoconazole",
+    "form": "Syrup",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 227.87
+  },
+  {
+    "id": "MID0120",
+    "medicine_name": "Carbamazepine Plus",
+    "drug_name": "Carbamazepine",
+    "form": "Tablet",
+    "manufacturer": "Acme Pharma",
+    "cost": 319.7
+  },
+  {
+    "id": "MID0121",
+    "medicine_name": "Metformin 500",
+    "drug_name": "Metformin",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs",
+    "cost": 53.46
+  },
+  {
+    "id": "MID0122",
+    "medicine_name": "Cetirizine 500",
+    "drug_name": "Cetirizine",
+    "form": "Cream",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 185.64
+  },
+  {
+    "id": "MID0123",
+    "medicine_name": "LevothyroxineFlex",
+    "drug_name": "Levothyroxine",
+    "form": "Serum",
+    "manufacturer": "GlobalMed",
+    "cost": 145.06
+  },
+  {
+    "id": "MID0124",
+    "medicine_name": "Doxycycline 250",
+    "drug_name": "Doxycycline",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma",
+    "cost": 111.76
+  },
+  {
+    "id": "MID0125",
+    "medicine_name": "GabapentinMax",
+    "drug_name": "Gabapentin",
+    "form": "Lotion",
+    "manufacturer": "Healix",
+    "cost": 164.98
+  },
+  {
+    "id": "MID0126",
+    "medicine_name": "Ibuprofen SR",
+    "drug_name": "Ibuprofen",
+    "form": "Tablet",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 197.66
+  },
+  {
+    "id": "MID0127",
+    "medicine_name": "Simvastatin SR",
+    "drug_name": "Simvastatin",
+    "form": "Lotion",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 53.48
+  },
+  {
+    "id": "MID0128",
+    "medicine_name": "PrednisoneFlex",
+    "drug_name": "Prednisone",
+    "form": "Ointment",
+    "manufacturer": "Wellness Labs",
+    "cost": 386.16
+  },
+  {
+    "id": "MID0129",
+    "medicine_name": "NaproxenMax",
+    "drug_name": "Naproxen",
+    "form": "Powder",
+    "manufacturer": "Wellness Labs",
+    "cost": 129.06
+  },
+  {
+    "id": "MID0130",
+    "medicine_name": "Warfarin XT",
+    "drug_name": "Warfarin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 221.09
+  },
+  {
+    "id": "MID0131",
+    "medicine_name": "MupirocinSoft",
+    "drug_name": "Mupirocin",
+    "form": "Serum",
+    "manufacturer": "MediLife",
+    "cost": 366.65
+  },
+  {
+    "id": "MID0132",
+    "medicine_name": "Omeprazole MD",
+    "drug_name": "Omeprazole",
+    "form": "Powder",
+    "manufacturer": "CureGen",
+    "cost": 275.12
+  },
+  {
+    "id": "MID0133",
+    "medicine_name": "MupirocinMax",
+    "drug_name": "Mupirocin",
+    "form": "Powder",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 425.01
+  },
+  {
+    "id": "MID0134",
+    "medicine_name": "Erythromycin Plus",
+    "drug_name": "Erythromycin",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 412.79
+  },
+  {
+    "id": "MID0135",
+    "medicine_name": "Omeprazole 500",
+    "drug_name": "Omeprazole",
+    "form": "Drops",
+    "manufacturer": "Sunrise Labs",
+    "cost": 82.43
+  },
+  {
+    "id": "MID0136",
+    "medicine_name": "AmlodipineRapid",
+    "drug_name": "Amlodipine",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs",
+    "cost": 437.79
+  },
+  {
+    "id": "MID0137",
+    "medicine_name": "Benzocaine 250",
+    "drug_name": "Benzocaine",
+    "form": "Syrup",
+    "manufacturer": "Healix",
+    "cost": 69.04
+  },
+  {
+    "id": "MID0138",
+    "medicine_name": "AlbuterolOne",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "Sunrise Labs",
+    "cost": 58.43
+  },
+  {
+    "id": "MID0139",
+    "medicine_name": "Hydrochlorothiazide ER",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Powder",
+    "manufacturer": "HealthCorp",
+    "cost": 464.52
+  },
+  {
+    "id": "MID0140",
+    "medicine_name": "AlbuterolCare",
+    "drug_name": "Albuterol",
+    "form": "Ointment",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 437.95
+  },
+  {
+    "id": "MID0141",
+    "medicine_name": "Sitagliptin 500",
+    "drug_name": "Sitagliptin",
+    "form": "Patch",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 309.09
+  },
+  {
+    "id": "MID0142",
+    "medicine_name": "Lisinopril XT",
+    "drug_name": "Lisinopril",
+    "form": "Ointment",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 308.03
+  },
+  {
+    "id": "MID0143",
+    "medicine_name": "Albuterol 250",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "MediLife",
+    "cost": 369.27
+  },
+  {
+    "id": "MID0144",
+    "medicine_name": "Metformin MD",
+    "drug_name": "Metformin",
+    "form": "Lotion",
+    "manufacturer": "MediLife",
+    "cost": 237.96
+  },
+  {
+    "id": "MID0145",
+    "medicine_name": "Neomycin SR",
+    "drug_name": "Neomycin",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp",
+    "cost": 101.83
+  },
+  {
+    "id": "MID0146",
+    "medicine_name": "InsulinSoft",
+    "drug_name": "Insulin",
+    "form": "Lotion",
+    "manufacturer": "CureGen",
+    "cost": 59.39
+  },
+  {
+    "id": "MID0147",
+    "medicine_name": "Budesonide 250",
+    "drug_name": "Budesonide",
+    "form": "Powder",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 196.15
+  },
+  {
+    "id": "MID0148",
+    "medicine_name": "Hydrochlorothiazide 500",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Drops",
+    "manufacturer": "CureGen",
+    "cost": 410.59
+  },
+  {
+    "id": "MID0149",
+    "medicine_name": "Warfarin ER",
+    "drug_name": "Warfarin",
+    "form": "Cream",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 328.16
+  },
+  {
+    "id": "MID0150",
+    "medicine_name": "Azithromycin Plus",
+    "drug_name": "Azithromycin",
+    "form": "Drops",
+    "manufacturer": "Sunrise Labs",
+    "cost": 424.41
+  },
+  {
+    "id": "MID0151",
+    "medicine_name": "Albuterol SR",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "MediLife",
+    "cost": 463.9
+  },
+  {
+    "id": "MID0152",
+    "medicine_name": "Insulin SR",
+    "drug_name": "Insulin",
+    "form": "Lotion",
+    "manufacturer": "Veridian Pharma",
+    "cost": 89.66
+  },
+  {
+    "id": "MID0153",
+    "medicine_name": "Carbamazepine SR",
+    "drug_name": "Carbamazepine",
+    "form": "Syrup",
+    "manufacturer": "Nova Health",
+    "cost": 430.02
+  },
+  {
+    "id": "MID0154",
+    "medicine_name": "Insulin SR",
+    "drug_name": "Insulin",
+    "form": "Syrup",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 159.49
+  },
+  {
+    "id": "MID0155",
+    "medicine_name": "Insulin ER",
+    "drug_name": "Insulin",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma",
+    "cost": 314.99
+  },
+  {
+    "id": "MID0156",
+    "medicine_name": "DoxycyclineMax",
+    "drug_name": "Doxycycline",
+    "form": "Ointment",
+    "manufacturer": "GlobalMed",
+    "cost": 285.78
+  },
+  {
+    "id": "MID0157",
+    "medicine_name": "SpironolactoneSafe",
+    "drug_name": "Spironolactone",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma",
+    "cost": 228.1
+  },
+  {
+    "id": "MID0158",
+    "medicine_name": "SimvastatinSafe",
+    "drug_name": "Simvastatin",
+    "form": "Syrup",
+    "manufacturer": "HealthCorp",
+    "cost": 189.62
+  },
+  {
+    "id": "MID0159",
+    "medicine_name": "CiprofloxacinOne",
+    "drug_name": "Ciprofloxacin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 202.78
+  },
+  {
+    "id": "MID0160",
+    "medicine_name": "NaproxenCare",
+    "drug_name": "Naproxen",
+    "form": "Powder",
+    "manufacturer": "GlobalMed",
+    "cost": 199.88
+  },
+  {
+    "id": "MID0161",
+    "medicine_name": "NitroglycerinFlex",
+    "drug_name": "Nitroglycerin",
+    "form": "Ointment",
+    "manufacturer": "GlobalMed",
+    "cost": 125.66
+  },
+  {
+    "id": "MID0162",
+    "medicine_name": "Warfarin Plus",
+    "drug_name": "Warfarin",
+    "form": "Powder",
+    "manufacturer": "HealthCorp",
+    "cost": 279.72
+  },
+  {
+    "id": "MID0163",
+    "medicine_name": "Hydrocortisone SR",
+    "drug_name": "Hydrocortisone",
+    "form": "Lotion",
+    "manufacturer": "Wellness Labs",
+    "cost": 101.31
+  },
+  {
+    "id": "MID0164",
+    "medicine_name": "Ciprofloxacin SR",
+    "drug_name": "Ciprofloxacin",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed",
+    "cost": 279.48
+  },
+  {
+    "id": "MID0165",
+    "medicine_name": "Nitroglycerin ER",
+    "drug_name": "Nitroglycerin",
+    "form": "Powder",
+    "manufacturer": "CureGen",
+    "cost": 457.67
+  },
+  {
+    "id": "MID0166",
+    "medicine_name": "Benzocaine ER",
+    "drug_name": "Benzocaine",
+    "form": "Cream",
+    "manufacturer": "CureGen",
+    "cost": 207.22
+  },
+  {
+    "id": "MID0167",
+    "medicine_name": "ErythromycinSafe",
+    "drug_name": "Erythromycin",
+    "form": "Patch",
+    "manufacturer": "MediLife",
+    "cost": 377.32
+  },
+  {
+    "id": "MID0168",
+    "medicine_name": "Hydrochlorothiazide ER",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Capsule",
+    "manufacturer": "CureGen",
+    "cost": 418.53
+  },
+  {
+    "id": "MID0169",
+    "medicine_name": "Simvastatin XT",
+    "drug_name": "Simvastatin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 416.77
+  },
+  {
+    "id": "MID0170",
+    "medicine_name": "Mometasone 500",
+    "drug_name": "Mometasone",
+    "form": "Powder",
+    "manufacturer": "Veridian Pharma",
+    "cost": 156.32
+  },
+  {
+    "id": "MID0171",
+    "medicine_name": "Warfarin 500",
+    "drug_name": "Warfarin",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs",
+    "cost": 115.9
+  },
+  {
+    "id": "MID0172",
+    "medicine_name": "MetforminPlus",
+    "drug_name": "Metformin",
+    "form": "Powder",
+    "manufacturer": "Veridian Pharma",
+    "cost": 138.77
+  },
+  {
+    "id": "MID0173",
+    "medicine_name": "Ranitidine ER",
+    "drug_name": "Ranitidine",
+    "form": "Powder",
+    "manufacturer": "Healix",
+    "cost": 321.08
+  },
+  {
+    "id": "MID0174",
+    "medicine_name": "ValacyclovirPlus",
+    "drug_name": "Valacyclovir",
+    "form": "Powder",
+    "manufacturer": "Healix",
+    "cost": 392.1
+  },
+  {
+    "id": "MID0175",
+    "medicine_name": "AlbuterolPlus",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "Wellness Labs",
+    "cost": 344.98
+  },
+  {
+    "id": "MID0176",
+    "medicine_name": "FurosemidePro",
+    "drug_name": "Furosemide",
+    "form": "Drops",
+    "manufacturer": "Wellness Labs",
+    "cost": 129.72
+  },
+  {
+    "id": "MID0177",
+    "medicine_name": "MetronidazolePro",
+    "drug_name": "Metronidazole",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs",
+    "cost": 397.78
+  },
+  {
+    "id": "MID0178",
+    "medicine_name": "Gabapentin SR",
+    "drug_name": "Gabapentin",
+    "form": "Serum",
+    "manufacturer": "Wellness Labs",
+    "cost": 272.35
+  },
+  {
+    "id": "MID0179",
+    "medicine_name": "Levothyroxine 500",
+    "drug_name": "Levothyroxine",
+    "form": "Serum",
+    "manufacturer": "Nova Health",
+    "cost": 389.5
+  },
+  {
+    "id": "MID0180",
+    "medicine_name": "Ibuprofen XT",
+    "drug_name": "Ibuprofen",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp",
+    "cost": 391.94
+  },
+  {
+    "id": "MID0181",
+    "medicine_name": "BacitracinOne",
+    "drug_name": "Bacitracin",
+    "form": "Serum",
+    "manufacturer": "Acme Pharma",
+    "cost": 252.01
+  },
+  {
+    "id": "MID0182",
+    "medicine_name": "Budesonide ER",
+    "drug_name": "Budesonide",
+    "form": "Drops",
+    "manufacturer": "Nova Health",
+    "cost": 465.87
+  },
+  {
+    "id": "MID0183",
+    "medicine_name": "SertralinePro",
+    "drug_name": "Sertraline",
+    "form": "Powder",
+    "manufacturer": "Acme Pharma",
+    "cost": 304.02
+  },
+  {
+    "id": "MID0184",
+    "medicine_name": "Prednisone XT",
+    "drug_name": "Prednisone",
+    "form": "Cream",
+    "manufacturer": "Sunrise Labs",
+    "cost": 335.88
+  },
+  {
+    "id": "MID0185",
+    "medicine_name": "Neomycin Plus",
+    "drug_name": "Neomycin",
+    "form": "Ointment",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 331.03
+  },
+  {
+    "id": "MID0186",
+    "medicine_name": "Diclofenac SR",
+    "drug_name": "Diclofenac",
+    "form": "Lotion",
+    "manufacturer": "Nova Health",
+    "cost": 438.91
+  },
+  {
+    "id": "MID0187",
+    "medicine_name": "TramadolCare",
+    "drug_name": "Tramadol",
+    "form": "Capsule",
+    "manufacturer": "HealthCorp",
+    "cost": 332.25
+  },
+  {
+    "id": "MID0188",
+    "medicine_name": "Allopurinol Plus",
+    "drug_name": "Allopurinol",
+    "form": "Capsule",
+    "manufacturer": "CureGen",
+    "cost": 117.93
+  },
+  {
+    "id": "MID0189",
+    "medicine_name": "EnalaprilSoft",
+    "drug_name": "Enalapril",
+    "form": "Cream",
+    "manufacturer": "Sunrise Labs",
+    "cost": 80.73
+  },
+  {
+    "id": "MID0190",
+    "medicine_name": "Ciprofloxacin ER",
+    "drug_name": "Ciprofloxacin",
+    "form": "Ointment",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 248.99
+  },
+  {
+    "id": "MID0191",
+    "medicine_name": "Enalapril MD",
+    "drug_name": "Enalapril",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed",
+    "cost": 186.27
+  },
+  {
+    "id": "MID0192",
+    "medicine_name": "LevothyroxineFlex",
+    "drug_name": "Levothyroxine",
+    "form": "Drops",
+    "manufacturer": "CureGen",
+    "cost": 173.6
+  },
+  {
+    "id": "MID0193",
+    "medicine_name": "Ketoconazole Plus",
+    "drug_name": "Ketoconazole",
+    "form": "Cream",
+    "manufacturer": "Sunrise Labs",
+    "cost": 75.28
+  },
+  {
+    "id": "MID0194",
+    "medicine_name": "Simvastatin XT",
+    "drug_name": "Simvastatin",
+    "form": "Ointment",
+    "manufacturer": "Nova Health",
+    "cost": 278.3
+  },
+  {
+    "id": "MID0195",
+    "medicine_name": "Hydrocortisone XT",
+    "drug_name": "Hydrocortisone",
+    "form": "Drops",
+    "manufacturer": "MediLife",
+    "cost": 189.68
+  },
+  {
+    "id": "MID0196",
+    "medicine_name": "Neomycin MD",
+    "drug_name": "Neomycin",
+    "form": "Lotion",
+    "manufacturer": "GlobalMed",
+    "cost": 253.36
+  },
+  {
+    "id": "MID0197",
+    "medicine_name": "IbuprofenPro",
+    "drug_name": "Ibuprofen",
+    "form": "Injection",
+    "manufacturer": "GlobalMed",
+    "cost": 75.6
+  },
+  {
+    "id": "MID0198",
+    "medicine_name": "Escitalopram SR",
+    "drug_name": "Escitalopram",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs",
+    "cost": 424.26
+  },
+  {
+    "id": "MID0199",
+    "medicine_name": "EnalaprilRapid",
+    "drug_name": "Enalapril",
+    "form": "Powder",
+    "manufacturer": "Sunrise Labs",
+    "cost": 84.53
+  },
+  {
+    "id": "MID0200",
+    "medicine_name": "Amlodipine ER",
+    "drug_name": "Amlodipine",
+    "form": "Drops",
+    "manufacturer": "GlobalMed",
+    "cost": 438.91
+  },
+  {
+    "id": "MID0201",
+    "medicine_name": "Tiotropium XT",
+    "drug_name": "Tiotropium",
+    "form": "Syrup",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 434.88
+  },
+  {
+    "id": "MID0202",
+    "medicine_name": "SitagliptinMax",
+    "drug_name": "Sitagliptin",
+    "form": "Serum",
+    "manufacturer": "Healix",
+    "cost": 326.75
+  },
+  {
+    "id": "MID0203",
+    "medicine_name": "CarbamazepineRapid",
+    "drug_name": "Carbamazepine",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs",
+    "cost": 278.18
+  },
+  {
+    "id": "MID0204",
+    "medicine_name": "Carbamazepine Plus",
+    "drug_name": "Carbamazepine",
+    "form": "Tablet",
+    "manufacturer": "Healix",
+    "cost": 258.22
+  },
+  {
+    "id": "MID0205",
+    "medicine_name": "Insulin SR",
+    "drug_name": "Insulin",
+    "form": "Lotion",
+    "manufacturer": "Healix",
+    "cost": 299.44
+  },
+  {
+    "id": "MID0206",
+    "medicine_name": "Benzocaine XT",
+    "drug_name": "Benzocaine",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma",
+    "cost": 406.32
+  },
+  {
+    "id": "MID0207",
+    "medicine_name": "Ibuprofen XT",
+    "drug_name": "Ibuprofen",
+    "form": "Injection",
+    "manufacturer": "GlobalMed",
+    "cost": 453.14
+  },
+  {
+    "id": "MID0208",
+    "medicine_name": "Simvastatin Plus",
+    "drug_name": "Simvastatin",
+    "form": "Lotion",
+    "manufacturer": "Wellness Labs",
+    "cost": 252.38
+  },
+  {
+    "id": "MID0209",
+    "medicine_name": "LosartanMax",
+    "drug_name": "Losartan",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed",
+    "cost": 414.42
+  },
+  {
+    "id": "MID0210",
+    "medicine_name": "Sitagliptin 250",
+    "drug_name": "Sitagliptin",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs",
+    "cost": 343.33
+  },
+  {
+    "id": "MID0211",
+    "medicine_name": "Fluconazole Plus",
+    "drug_name": "Fluconazole",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma",
+    "cost": 194.69
+  },
+  {
+    "id": "MID0212",
+    "medicine_name": "DiclofenacFlex",
+    "drug_name": "Diclofenac",
+    "form": "Ointment",
+    "manufacturer": "Wellness Labs",
+    "cost": 264.03
+  },
+  {
+    "id": "MID0213",
+    "medicine_name": "OmeprazoleRapid",
+    "drug_name": "Omeprazole",
+    "form": "Ointment",
+    "manufacturer": "CureGen",
+    "cost": 117.89
+  },
+  {
+    "id": "MID0214",
+    "medicine_name": "Salmeterol XT",
+    "drug_name": "Salmeterol",
+    "form": "Serum",
+    "manufacturer": "MediLife",
+    "cost": 77.84
+  },
+  {
+    "id": "MID0215",
+    "medicine_name": "Escitalopram 250",
+    "drug_name": "Escitalopram",
+    "form": "Ointment",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 96.58
+  },
+  {
+    "id": "MID0216",
+    "medicine_name": "Valacyclovir MD",
+    "drug_name": "Valacyclovir",
+    "form": "Cream",
+    "manufacturer": "Healix",
+    "cost": 454.61
+  },
+  {
+    "id": "MID0217",
+    "medicine_name": "Montelukast Plus",
+    "drug_name": "Montelukast",
+    "form": "Cream",
+    "manufacturer": "Veridian Pharma",
+    "cost": 204.55
+  },
+  {
+    "id": "MID0218",
+    "medicine_name": "CetirizinePro",
+    "drug_name": "Cetirizine",
+    "form": "Powder",
+    "manufacturer": "CureGen",
+    "cost": 371.44
+  },
+  {
+    "id": "MID0219",
+    "medicine_name": "BacitracinSafe",
+    "drug_name": "Bacitracin",
+    "form": "Lotion",
+    "manufacturer": "MediLife",
+    "cost": 277.05
+  },
+  {
+    "id": "MID0220",
+    "medicine_name": "Salmeterol MD",
+    "drug_name": "Salmeterol",
+    "form": "Lotion",
+    "manufacturer": "Veridian Pharma",
+    "cost": 127.65
+  },
+  {
+    "id": "MID0221",
+    "medicine_name": "BacitracinAdvance",
+    "drug_name": "Bacitracin",
+    "form": "Patch",
+    "manufacturer": "Healix",
+    "cost": 161.48
+  },
+  {
+    "id": "MID0222",
+    "medicine_name": "TiotropiumFlex",
+    "drug_name": "Tiotropium",
+    "form": "Tablet",
+    "manufacturer": "Acme Pharma",
+    "cost": 246.99
+  },
+  {
+    "id": "MID0223",
+    "medicine_name": "Metronidazole XT",
+    "drug_name": "Metronidazole",
+    "form": "Injection",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 247.74
+  },
+  {
+    "id": "MID0224",
+    "medicine_name": "Mometasone MD",
+    "drug_name": "Mometasone",
+    "form": "Serum",
+    "manufacturer": "Nova Health",
+    "cost": 285.24
+  },
+  {
+    "id": "MID0225",
+    "medicine_name": "SertralineOne",
+    "drug_name": "Sertraline",
+    "form": "Drops",
+    "manufacturer": "Wellness Labs",
+    "cost": 121.44
+  },
+  {
+    "id": "MID0226",
+    "medicine_name": "DoxycyclineFlex",
+    "drug_name": "Doxycycline",
+    "form": "Ointment",
+    "manufacturer": "Apex Pharmaceuticals",
+    "cost": 217.78
+  },
+  {
+    "id": "MID0227",
+    "medicine_name": "DiclofenacPro",
+    "drug_name": "Diclofenac",
+    "form": "Capsule",
+    "manufacturer": "Wellness Labs",
+    "cost": 177.3
+  },
+  {
+    "id": "MID0228",
+    "medicine_name": "HydrocortisoneSoft",
+    "drug_name": "Hydrocortisone",
+    "form": "Lotion",
+    "manufacturer": "Nova Health",
+    "cost": 233.95
+  },
+  {
+    "id": "MID0229",
+    "medicine_name": "Sertraline 250",
+    "drug_name": "Sertraline",
+    "form": "Capsule",
+    "manufacturer": "HealthCorp",
+    "cost": 202.27
+  },
+  {
+    "id": "MID0230",
+    "medicine_name": "Allopurinol MD",
+    "drug_name": "Allopurinol",
+    "form": "Injection",
+    "manufacturer": "Healix",
+    "cost": 319.05
+  },
+  {
+    "id": "MID0231",
+    "medicine_name": "Sertraline 250",
+    "drug_name": "Sertraline",
+    "form": "Capsule",
+    "manufacturer": "Nova Health",
+    "cost": 405.15
+  },
+  {
+    "id": "MID0232",
+    "medicine_name": "RanitidineCare",
+    "drug_name": "Ranitidine",
+    "form": "Powder",
+    "manufacturer": "Healix",
+    "cost": 341.29
+  },
+  {
+    "id": "MID0233",
+    "medicine_name": "Allopurinol SR",
+    "drug_name": "Allopurinol",
+    "form": "Cream",
+    "manufacturer": "Acme Pharma",
+    "cost": 79.66
+  },
+  {
+    "id": "MID0234",
+    "medicine_name": "Warfarin 250",
+    "drug_name": "Warfarin",
+    "form": "Ointment",
+    "manufacturer": "Wellness Labs",
+    "cost": 92.53
+  },
+  {
+    "id": "MID0235",
+    "medicine_name": "EscitalopramRapid",
+    "drug_name": "Escitalopram",
+    "form": "Ointment",
+    "manufacturer": "Veridian Pharma",
+    "cost": 355.27
+  },
+  {
+    "id": "MID0236",
+    "medicine_name": "Neomycin Plus",
+    "drug_name": "Neomycin",
+    "form": "Drops",
+    "manufacturer": "Wellness Labs",
+    "cost": 177.87
+  },
+  {
+    "id": "MID0237",
+    "medicine_name": "TramadolMax",
+    "drug_name": "Tramadol",
+    "form": "Patch",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 375.68
+  },
+  {
+    "id": "MID0238",
+    "medicine_name": "TramadolPlus",
+    "drug_name": "Tramadol",
+    "form": "Cream",
+    "manufacturer": "MediLife",
+    "cost": 345.45
+  },
+  {
+    "id": "MID0239",
+    "medicine_name": "NitroglycerinCare",
+    "drug_name": "Nitroglycerin",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp",
+    "cost": 457.85
+  },
+  {
+    "id": "MID0240",
+    "medicine_name": "MupirocinOne",
+    "drug_name": "Mupirocin",
+    "form": "Injection",
+    "manufacturer": "Healix",
+    "cost": 442.98
+  },
+  {
+    "id": "MID0241",
+    "medicine_name": "Gabapentin SR",
+    "drug_name": "Gabapentin",
+    "form": "Tablet",
+    "manufacturer": "Sunrise Labs",
+    "cost": 200.01
+  },
+  {
+    "id": "MID0242",
+    "medicine_name": "MetforminCare",
+    "drug_name": "Metformin",
+    "form": "Patch",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 312.23
+  },
+  {
+    "id": "MID0243",
+    "medicine_name": "Amoxicillin ER",
+    "drug_name": "Amoxicillin",
+    "form": "Tablet",
+    "manufacturer": "Prime Pharmaceuticals",
+    "cost": 113.64
+  },
+  {
+    "id": "MID0244",
+    "medicine_name": "Prednisone ER",
+    "drug_name": "Prednisone",
+    "form": "Capsule",
+    "manufacturer": "MediLife",
+    "cost": 207.42
+  },
+  {
+    "id": "MID0245",
+    "medicine_name": "Levothyroxine MD",
+    "drug_name": "Levothyroxine",
+    "form": "Syrup",
+    "manufacturer": "Wellness Labs",
+    "cost": 485.46
+  },
+  {
+    "id": "MID0246",
+    "medicine_name": "AtorvastatinFlex",
+    "drug_name": "Atorvastatin",
+    "form": "Drops",
+    "manufacturer": "HealthCorp",
+    "cost": 364.32
+  },
+  {
+    "id": "MID0247",
+    "medicine_name": "Budesonide MD",
+    "drug_name": "Budesonide",
+    "form": "Tablet",
+    "manufacturer": "MediLife",
+    "cost": 226.38
+  },
+  {
+    "id": "MID0248",
+    "medicine_name": "Metronidazole SR",
+    "drug_name": "Metronidazole",
+    "form": "Injection",
+    "manufacturer": "Wellness Labs",
+    "cost": 317.77
+  },
+  {
+    "id": "MID0249",
+    "medicine_name": "Mometasone SR",
+    "drug_name": "Mometasone",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs",
+    "cost": 472.1
+  },
+  {
+    "id": "MID0250",
+    "medicine_name": "Nitroglycerin 500",
+    "drug_name": "Nitroglycerin",
+    "form": "Injection",
+    "manufacturer": "Nova Health",
+    "cost": 189.31
+  }
+]

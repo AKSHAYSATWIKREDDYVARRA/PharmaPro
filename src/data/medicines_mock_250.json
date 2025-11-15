@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "MID0001",
+    "medicine_name": "SalmeterolPlus",
+    "drug_name": "Salmeterol",
+    "form": "Capsule",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0002",
+    "medicine_name": "FluconazoleMax",
+    "drug_name": "Fluconazole",
+    "form": "Syrup",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0003",
+    "medicine_name": "Metformin SR",
+    "drug_name": "Metformin",
+    "form": "Powder",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0004",
+    "medicine_name": "Fluconazole ER",
+    "drug_name": "Fluconazole",
+    "form": "Drops",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0005",
+    "medicine_name": "Tiotropium 250",
+    "drug_name": "Tiotropium",
+    "form": "Drops",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0006",
+    "medicine_name": "DiclofenacAdvance",
+    "drug_name": "Diclofenac",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0007",
+    "medicine_name": "AlbuterolCare",
+    "drug_name": "Albuterol",
+    "form": "Syrup",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0008",
+    "medicine_name": "Amlodipine MD",
+    "drug_name": "Amlodipine",
+    "form": "Capsule",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0009",
+    "medicine_name": "NaproxenPlus",
+    "drug_name": "Naproxen",
+    "form": "Cream",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0010",
+    "medicine_name": "Azithromycin MD",
+    "drug_name": "Azithromycin",
+    "form": "Serum",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0011",
+    "medicine_name": "Sitagliptin SR",
+    "drug_name": "Sitagliptin",
+    "form": "Injection",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0012",
+    "medicine_name": "BudesonideFlex",
+    "drug_name": "Budesonide",
+    "form": "Lotion",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0013",
+    "medicine_name": "Amlodipine MD",
+    "drug_name": "Amlodipine",
+    "form": "Serum",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0014",
+    "medicine_name": "Losartan XT",
+    "drug_name": "Losartan",
+    "form": "Injection",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0015",
+    "medicine_name": "MupirocinMax",
+    "drug_name": "Mupirocin",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0016",
+    "medicine_name": "Carbamazepine XT",
+    "drug_name": "Carbamazepine",
+    "form": "Lotion",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0017",
+    "medicine_name": "NeomycinCare",
+    "drug_name": "Neomycin",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0018",
+    "medicine_name": "Fluconazole SR",
+    "drug_name": "Fluconazole",
+    "form": "Tablet",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0019",
+    "medicine_name": "ValacyclovirCare",
+    "drug_name": "Valacyclovir",
+    "form": "Injection",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0020",
+    "medicine_name": "Tiotropium ER",
+    "drug_name": "Tiotropium",
+    "form": "Ointment",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0021",
+    "medicine_name": "ClarithromycinFlex",
+    "drug_name": "Clarithromycin",
+    "form": "Drops",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0022",
+    "medicine_name": "Metronidazole ER",
+    "drug_name": "Metronidazole",
+    "form": "Serum",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0023",
+    "medicine_name": "SpironolactonePlus",
+    "drug_name": "Spironolactone",
+    "form": "Capsule",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0024",
+    "medicine_name": "Salmeterol 500",
+    "drug_name": "Salmeterol",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0025",
+    "medicine_name": "Naproxen 250",
+    "drug_name": "Naproxen",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0026",
+    "medicine_name": "MupirocinOne",
+    "drug_name": "Mupirocin",
+    "form": "Capsule",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0027",
+    "medicine_name": "Levothyroxine 500",
+    "drug_name": "Levothyroxine",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0028",
+    "medicine_name": "KetoconazoleOne",
+    "drug_name": "Ketoconazole",
+    "form": "Cream",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0029",
+    "medicine_name": "AmlodipineFlex",
+    "drug_name": "Amlodipine",
+    "form": "Patch",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0030",
+    "medicine_name": "Naproxen ER",
+    "drug_name": "Naproxen",
+    "form": "Lotion",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0031",
+    "medicine_name": "Bacitracin 500",
+    "drug_name": "Bacitracin",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0032",
+    "medicine_name": "Azithromycin ER",
+    "drug_name": "Azithromycin",
+    "form": "Injection",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0033",
+    "medicine_name": "MetforminPro",
+    "drug_name": "Metformin",
+    "form": "Capsule",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0034",
+    "medicine_name": "BacitracinAdvance",
+    "drug_name": "Bacitracin",
+    "form": "Syrup",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0035",
+    "medicine_name": "LosartanOne",
+    "drug_name": "Losartan",
+    "form": "Cream",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0036",
+    "medicine_name": "PrednisoneCare",
+    "drug_name": "Prednisone",
+    "form": "Drops",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0037",
+    "medicine_name": "Budesonide 250",
+    "drug_name": "Budesonide",
+    "form": "Patch",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0038",
+    "medicine_name": "Azithromycin SR",
+    "drug_name": "Azithromycin",
+    "form": "Lotion",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0039",
+    "medicine_name": "Clarithromycin SR",
+    "drug_name": "Clarithromycin",
+    "form": "Lotion",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0040",
+    "medicine_name": "Salmeterol SR",
+    "drug_name": "Salmeterol",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0041",
+    "medicine_name": "Omeprazole 500",
+    "drug_name": "Omeprazole",
+    "form": "Drops",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0042",
+    "medicine_name": "Carbamazepine ER",
+    "drug_name": "Carbamazepine",
+    "form": "Syrup",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0043",
+    "medicine_name": "Diclofenac Plus",
+    "drug_name": "Diclofenac",
+    "form": "Serum",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0044",
+    "medicine_name": "Gabapentin Plus",
+    "drug_name": "Gabapentin",
+    "form": "Serum",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0045",
+    "medicine_name": "Mupirocin Plus",
+    "drug_name": "Mupirocin",
+    "form": "Patch",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0046",
+    "medicine_name": "Diclofenac 250",
+    "drug_name": "Diclofenac",
+    "form": "Capsule",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0047",
+    "medicine_name": "Atorvastatin ER",
+    "drug_name": "Atorvastatin",
+    "form": "Serum",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0048",
+    "medicine_name": "Nitroglycerin 250",
+    "drug_name": "Nitroglycerin",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0049",
+    "medicine_name": "Metformin 500",
+    "drug_name": "Metformin",
+    "form": "Lotion",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0050",
+    "medicine_name": "Montelukast 500",
+    "drug_name": "Montelukast",
+    "form": "Tablet",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0051",
+    "medicine_name": "Erythromycin Plus",
+    "drug_name": "Erythromycin",
+    "form": "Ointment",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0052",
+    "medicine_name": "Budesonide ER",
+    "drug_name": "Budesonide",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0053",
+    "medicine_name": "MetronidazolePlus",
+    "drug_name": "Metronidazole",
+    "form": "Drops",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0054",
+    "medicine_name": "Cetirizine MD",
+    "drug_name": "Cetirizine",
+    "form": "Powder",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0055",
+    "medicine_name": "Losartan ER",
+    "drug_name": "Losartan",
+    "form": "Tablet",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0056",
+    "medicine_name": "Naproxen 250",
+    "drug_name": "Naproxen",
+    "form": "Capsule",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0057",
+    "medicine_name": "MetronidazolePlus",
+    "drug_name": "Metronidazole",
+    "form": "Powder",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0058",
+    "medicine_name": "Budesonide XT",
+    "drug_name": "Budesonide",
+    "form": "Powder",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0059",
+    "medicine_name": "Budesonide ER",
+    "drug_name": "Budesonide",
+    "form": "Injection",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0060",
+    "medicine_name": "Tiotropium MD",
+    "drug_name": "Tiotropium",
+    "form": "Cream",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0061",
+    "medicine_name": "ParacetamolSafe",
+    "drug_name": "Paracetamol",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0062",
+    "medicine_name": "Omeprazole ER",
+    "drug_name": "Omeprazole",
+    "form": "Drops",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0063",
+    "medicine_name": "Omeprazole 500",
+    "drug_name": "Omeprazole",
+    "form": "Lotion",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0064",
+    "medicine_name": "BenzocaineSafe",
+    "drug_name": "Benzocaine",
+    "form": "Cream",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0065",
+    "medicine_name": "Propranolol Plus",
+    "drug_name": "Propranolol",
+    "form": "Tablet",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0066",
+    "medicine_name": "AtorvastatinMax",
+    "drug_name": "Atorvastatin",
+    "form": "Cream",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0067",
+    "medicine_name": "Clarithromycin ER",
+    "drug_name": "Clarithromycin",
+    "form": "Syrup",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0068",
+    "medicine_name": "Levothyroxine XT",
+    "drug_name": "Levothyroxine",
+    "form": "Lotion",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0069",
+    "medicine_name": "MetforminSoft",
+    "drug_name": "Metformin",
+    "form": "Patch",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0070",
+    "medicine_name": "ParacetamolAdvance",
+    "drug_name": "Paracetamol",
+    "form": "Injection",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0071",
+    "medicine_name": "LosartanOne",
+    "drug_name": "Losartan",
+    "form": "Ointment",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0072",
+    "medicine_name": "ParacetamolMax",
+    "drug_name": "Paracetamol",
+    "form": "Capsule",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0073",
+    "medicine_name": "SimvastatinPlus",
+    "drug_name": "Simvastatin",
+    "form": "Drops",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0074",
+    "medicine_name": "Clarithromycin XT",
+    "drug_name": "Clarithromycin",
+    "form": "Syrup",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0075",
+    "medicine_name": "Erythromycin ER",
+    "drug_name": "Erythromycin",
+    "form": "Tablet",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0076",
+    "medicine_name": "AmlodipineOne",
+    "drug_name": "Amlodipine",
+    "form": "Injection",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0077",
+    "medicine_name": "SitagliptinCare",
+    "drug_name": "Sitagliptin",
+    "form": "Syrup",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0078",
+    "medicine_name": "TramadolAdvance",
+    "drug_name": "Tramadol",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0079",
+    "medicine_name": "Erythromycin MD",
+    "drug_name": "Erythromycin",
+    "form": "Serum",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0080",
+    "medicine_name": "AmlodipinePlus",
+    "drug_name": "Amlodipine",
+    "form": "Serum",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0081",
+    "medicine_name": "Clopidogrel MD",
+    "drug_name": "Clopidogrel",
+    "form": "Ointment",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0082",
+    "medicine_name": "Fluconazole XT",
+    "drug_name": "Fluconazole",
+    "form": "Tablet",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0083",
+    "medicine_name": "BacitracinRapid",
+    "drug_name": "Bacitracin",
+    "form": "Cream",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0084",
+    "medicine_name": "MupirocinRapid",
+    "drug_name": "Mupirocin",
+    "form": "Drops",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0085",
+    "medicine_name": "DoxycyclineSafe",
+    "drug_name": "Doxycycline",
+    "form": "Syrup",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0086",
+    "medicine_name": "Ibuprofen Plus",
+    "drug_name": "Ibuprofen",
+    "form": "Capsule",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0087",
+    "medicine_name": "Hydrochlorothiazide 250",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Powder",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0088",
+    "medicine_name": "Doxycycline MD",
+    "drug_name": "Doxycycline",
+    "form": "Tablet",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0089",
+    "medicine_name": "Mupirocin SR",
+    "drug_name": "Mupirocin",
+    "form": "Patch",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0090",
+    "medicine_name": "LevothyroxineRapid",
+    "drug_name": "Levothyroxine",
+    "form": "Powder",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0091",
+    "medicine_name": "Ketoconazole 500",
+    "drug_name": "Ketoconazole",
+    "form": "Cream",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0092",
+    "medicine_name": "Montelukast 500",
+    "drug_name": "Montelukast",
+    "form": "Cream",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0093",
+    "medicine_name": "EscitalopramAdvance",
+    "drug_name": "Escitalopram",
+    "form": "Patch",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0094",
+    "medicine_name": "Montelukast ER",
+    "drug_name": "Montelukast",
+    "form": "Drops",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0095",
+    "medicine_name": "ErythromycinSafe",
+    "drug_name": "Erythromycin",
+    "form": "Powder",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0096",
+    "medicine_name": "Nitroglycerin MD",
+    "drug_name": "Nitroglycerin",
+    "form": "Ointment",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0097",
+    "medicine_name": "Losartan Plus",
+    "drug_name": "Losartan",
+    "form": "Patch",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0098",
+    "medicine_name": "SitagliptinMax",
+    "drug_name": "Sitagliptin",
+    "form": "Injection",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0099",
+    "medicine_name": "MupirocinCare",
+    "drug_name": "Mupirocin",
+    "form": "Cream",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0100",
+    "medicine_name": "AmoxicillinCare",
+    "drug_name": "Amoxicillin",
+    "form": "Tablet",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0101",
+    "medicine_name": "Bacitracin Plus",
+    "drug_name": "Bacitracin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0102",
+    "medicine_name": "Clopidogrel ER",
+    "drug_name": "Clopidogrel",
+    "form": "Serum",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0103",
+    "medicine_name": "NeomycinMax",
+    "drug_name": "Neomycin",
+    "form": "Tablet",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0104",
+    "medicine_name": "Lisinopril ER",
+    "drug_name": "Lisinopril",
+    "form": "Drops",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0105",
+    "medicine_name": "AllopurinolPro",
+    "drug_name": "Allopurinol",
+    "form": "Syrup",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0106",
+    "medicine_name": "NaproxenPro",
+    "drug_name": "Naproxen",
+    "form": "Injection",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0107",
+    "medicine_name": "Enalapril ER",
+    "drug_name": "Enalapril",
+    "form": "Serum",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0108",
+    "medicine_name": "FurosemideFlex",
+    "drug_name": "Furosemide",
+    "form": "Ointment",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0109",
+    "medicine_name": "AlbuterolPro",
+    "drug_name": "Albuterol",
+    "form": "Drops",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0110",
+    "medicine_name": "Nitroglycerin XT",
+    "drug_name": "Nitroglycerin",
+    "form": "Capsule",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0111",
+    "medicine_name": "Carbamazepine 500",
+    "drug_name": "Carbamazepine",
+    "form": "Capsule",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0112",
+    "medicine_name": "Simvastatin XT",
+    "drug_name": "Simvastatin",
+    "form": "Lotion",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0113",
+    "medicine_name": "Allopurinol 500",
+    "drug_name": "Allopurinol",
+    "form": "Serum",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0114",
+    "medicine_name": "BacitracinPlus",
+    "drug_name": "Bacitracin",
+    "form": "Powder",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0115",
+    "medicine_name": "EscitalopramPlus",
+    "drug_name": "Escitalopram",
+    "form": "Ointment",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0116",
+    "medicine_name": "Hydrocortisone Plus",
+    "drug_name": "Hydrocortisone",
+    "form": "Serum",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0117",
+    "medicine_name": "Diclofenac XT",
+    "drug_name": "Diclofenac",
+    "form": "Powder",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0118",
+    "medicine_name": "Spironolactone Plus",
+    "drug_name": "Spironolactone",
+    "form": "Tablet",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0119",
+    "medicine_name": "KetoconazolePro",
+    "drug_name": "Ketoconazole",
+    "form": "Syrup",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0120",
+    "medicine_name": "Carbamazepine Plus",
+    "drug_name": "Carbamazepine",
+    "form": "Tablet",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0121",
+    "medicine_name": "Metformin 500",
+    "drug_name": "Metformin",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0122",
+    "medicine_name": "Cetirizine 500",
+    "drug_name": "Cetirizine",
+    "form": "Cream",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0123",
+    "medicine_name": "LevothyroxineFlex",
+    "drug_name": "Levothyroxine",
+    "form": "Serum",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0124",
+    "medicine_name": "Doxycycline 250",
+    "drug_name": "Doxycycline",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0125",
+    "medicine_name": "GabapentinMax",
+    "drug_name": "Gabapentin",
+    "form": "Lotion",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0126",
+    "medicine_name": "Ibuprofen SR",
+    "drug_name": "Ibuprofen",
+    "form": "Tablet",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0127",
+    "medicine_name": "Simvastatin SR",
+    "drug_name": "Simvastatin",
+    "form": "Lotion",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0128",
+    "medicine_name": "PrednisoneFlex",
+    "drug_name": "Prednisone",
+    "form": "Ointment",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0129",
+    "medicine_name": "NaproxenMax",
+    "drug_name": "Naproxen",
+    "form": "Powder",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0130",
+    "medicine_name": "Warfarin XT",
+    "drug_name": "Warfarin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0131",
+    "medicine_name": "MupirocinSoft",
+    "drug_name": "Mupirocin",
+    "form": "Serum",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0132",
+    "medicine_name": "Omeprazole MD",
+    "drug_name": "Omeprazole",
+    "form": "Powder",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0133",
+    "medicine_name": "MupirocinMax",
+    "drug_name": "Mupirocin",
+    "form": "Powder",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0134",
+    "medicine_name": "Erythromycin Plus",
+    "drug_name": "Erythromycin",
+    "form": "Tablet",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0135",
+    "medicine_name": "Omeprazole 500",
+    "drug_name": "Omeprazole",
+    "form": "Drops",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0136",
+    "medicine_name": "AmlodipineRapid",
+    "drug_name": "Amlodipine",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0137",
+    "medicine_name": "Benzocaine 250",
+    "drug_name": "Benzocaine",
+    "form": "Syrup",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0138",
+    "medicine_name": "AlbuterolOne",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0139",
+    "medicine_name": "Hydrochlorothiazide ER",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Powder",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0140",
+    "medicine_name": "AlbuterolCare",
+    "drug_name": "Albuterol",
+    "form": "Ointment",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0141",
+    "medicine_name": "Sitagliptin 500",
+    "drug_name": "Sitagliptin",
+    "form": "Patch",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0142",
+    "medicine_name": "Lisinopril XT",
+    "drug_name": "Lisinopril",
+    "form": "Ointment",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0143",
+    "medicine_name": "Albuterol 250",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0144",
+    "medicine_name": "Metformin MD",
+    "drug_name": "Metformin",
+    "form": "Lotion",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0145",
+    "medicine_name": "Neomycin SR",
+    "drug_name": "Neomycin",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0146",
+    "medicine_name": "InsulinSoft",
+    "drug_name": "Insulin",
+    "form": "Lotion",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0147",
+    "medicine_name": "Budesonide 250",
+    "drug_name": "Budesonide",
+    "form": "Powder",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0148",
+    "medicine_name": "Hydrochlorothiazide 500",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Drops",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0149",
+    "medicine_name": "Warfarin ER",
+    "drug_name": "Warfarin",
+    "form": "Cream",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0150",
+    "medicine_name": "Azithromycin Plus",
+    "drug_name": "Azithromycin",
+    "form": "Drops",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0151",
+    "medicine_name": "Albuterol SR",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0152",
+    "medicine_name": "Insulin SR",
+    "drug_name": "Insulin",
+    "form": "Lotion",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0153",
+    "medicine_name": "Carbamazepine SR",
+    "drug_name": "Carbamazepine",
+    "form": "Syrup",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0154",
+    "medicine_name": "Insulin SR",
+    "drug_name": "Insulin",
+    "form": "Syrup",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0155",
+    "medicine_name": "Insulin ER",
+    "drug_name": "Insulin",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0156",
+    "medicine_name": "DoxycyclineMax",
+    "drug_name": "Doxycycline",
+    "form": "Ointment",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0157",
+    "medicine_name": "SpironolactoneSafe",
+    "drug_name": "Spironolactone",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0158",
+    "medicine_name": "SimvastatinSafe",
+    "drug_name": "Simvastatin",
+    "form": "Syrup",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0159",
+    "medicine_name": "CiprofloxacinOne",
+    "drug_name": "Ciprofloxacin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0160",
+    "medicine_name": "NaproxenCare",
+    "drug_name": "Naproxen",
+    "form": "Powder",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0161",
+    "medicine_name": "NitroglycerinFlex",
+    "drug_name": "Nitroglycerin",
+    "form": "Ointment",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0162",
+    "medicine_name": "Warfarin Plus",
+    "drug_name": "Warfarin",
+    "form": "Powder",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0163",
+    "medicine_name": "Hydrocortisone SR",
+    "drug_name": "Hydrocortisone",
+    "form": "Lotion",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0164",
+    "medicine_name": "Ciprofloxacin SR",
+    "drug_name": "Ciprofloxacin",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0165",
+    "medicine_name": "Nitroglycerin ER",
+    "drug_name": "Nitroglycerin",
+    "form": "Powder",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0166",
+    "medicine_name": "Benzocaine ER",
+    "drug_name": "Benzocaine",
+    "form": "Cream",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0167",
+    "medicine_name": "ErythromycinSafe",
+    "drug_name": "Erythromycin",
+    "form": "Patch",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0168",
+    "medicine_name": "Hydrochlorothiazide ER",
+    "drug_name": "Hydrochlorothiazide",
+    "form": "Capsule",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0169",
+    "medicine_name": "Simvastatin XT",
+    "drug_name": "Simvastatin",
+    "form": "Capsule",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0170",
+    "medicine_name": "Mometasone 500",
+    "drug_name": "Mometasone",
+    "form": "Powder",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0171",
+    "medicine_name": "Warfarin 500",
+    "drug_name": "Warfarin",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0172",
+    "medicine_name": "MetforminPlus",
+    "drug_name": "Metformin",
+    "form": "Powder",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0173",
+    "medicine_name": "Ranitidine ER",
+    "drug_name": "Ranitidine",
+    "form": "Powder",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0174",
+    "medicine_name": "ValacyclovirPlus",
+    "drug_name": "Valacyclovir",
+    "form": "Powder",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0175",
+    "medicine_name": "AlbuterolPlus",
+    "drug_name": "Albuterol",
+    "form": "Powder",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0176",
+    "medicine_name": "FurosemidePro",
+    "drug_name": "Furosemide",
+    "form": "Drops",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0177",
+    "medicine_name": "MetronidazolePro",
+    "drug_name": "Metronidazole",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0178",
+    "medicine_name": "Gabapentin SR",
+    "drug_name": "Gabapentin",
+    "form": "Serum",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0179",
+    "medicine_name": "Levothyroxine 500",
+    "drug_name": "Levothyroxine",
+    "form": "Serum",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0180",
+    "medicine_name": "Ibuprofen XT",
+    "drug_name": "Ibuprofen",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0181",
+    "medicine_name": "BacitracinOne",
+    "drug_name": "Bacitracin",
+    "form": "Serum",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0182",
+    "medicine_name": "Budesonide ER",
+    "drug_name": "Budesonide",
+    "form": "Drops",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0183",
+    "medicine_name": "SertralinePro",
+    "drug_name": "Sertraline",
+    "form": "Powder",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0184",
+    "medicine_name": "Prednisone XT",
+    "drug_name": "Prednisone",
+    "form": "Cream",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0185",
+    "medicine_name": "Neomycin Plus",
+    "drug_name": "Neomycin",
+    "form": "Ointment",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0186",
+    "medicine_name": "Diclofenac SR",
+    "drug_name": "Diclofenac",
+    "form": "Lotion",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0187",
+    "medicine_name": "TramadolCare",
+    "drug_name": "Tramadol",
+    "form": "Capsule",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0188",
+    "medicine_name": "Allopurinol Plus",
+    "drug_name": "Allopurinol",
+    "form": "Capsule",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0189",
+    "medicine_name": "EnalaprilSoft",
+    "drug_name": "Enalapril",
+    "form": "Cream",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0190",
+    "medicine_name": "Ciprofloxacin ER",
+    "drug_name": "Ciprofloxacin",
+    "form": "Ointment",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0191",
+    "medicine_name": "Enalapril MD",
+    "drug_name": "Enalapril",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0192",
+    "medicine_name": "LevothyroxineFlex",
+    "drug_name": "Levothyroxine",
+    "form": "Drops",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0193",
+    "medicine_name": "Ketoconazole Plus",
+    "drug_name": "Ketoconazole",
+    "form": "Cream",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0194",
+    "medicine_name": "Simvastatin XT",
+    "drug_name": "Simvastatin",
+    "form": "Ointment",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0195",
+    "medicine_name": "Hydrocortisone XT",
+    "drug_name": "Hydrocortisone",
+    "form": "Drops",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0196",
+    "medicine_name": "Neomycin MD",
+    "drug_name": "Neomycin",
+    "form": "Lotion",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0197",
+    "medicine_name": "IbuprofenPro",
+    "drug_name": "Ibuprofen",
+    "form": "Injection",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0198",
+    "medicine_name": "Escitalopram SR",
+    "drug_name": "Escitalopram",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0199",
+    "medicine_name": "EnalaprilRapid",
+    "drug_name": "Enalapril",
+    "form": "Powder",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0200",
+    "medicine_name": "Amlodipine ER",
+    "drug_name": "Amlodipine",
+    "form": "Drops",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0201",
+    "medicine_name": "Tiotropium XT",
+    "drug_name": "Tiotropium",
+    "form": "Syrup",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0202",
+    "medicine_name": "SitagliptinMax",
+    "drug_name": "Sitagliptin",
+    "form": "Serum",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0203",
+    "medicine_name": "CarbamazepineRapid",
+    "drug_name": "Carbamazepine",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0204",
+    "medicine_name": "Carbamazepine Plus",
+    "drug_name": "Carbamazepine",
+    "form": "Tablet",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0205",
+    "medicine_name": "Insulin SR",
+    "drug_name": "Insulin",
+    "form": "Lotion",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0206",
+    "medicine_name": "Benzocaine XT",
+    "drug_name": "Benzocaine",
+    "form": "Capsule",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0207",
+    "medicine_name": "Ibuprofen XT",
+    "drug_name": "Ibuprofen",
+    "form": "Injection",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0208",
+    "medicine_name": "Simvastatin Plus",
+    "drug_name": "Simvastatin",
+    "form": "Lotion",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0209",
+    "medicine_name": "LosartanMax",
+    "drug_name": "Losartan",
+    "form": "Syrup",
+    "manufacturer": "GlobalMed"
+  },
+  {
+    "id": "MID0210",
+    "medicine_name": "Sitagliptin 250",
+    "drug_name": "Sitagliptin",
+    "form": "Patch",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0211",
+    "medicine_name": "Fluconazole Plus",
+    "drug_name": "Fluconazole",
+    "form": "Ointment",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0212",
+    "medicine_name": "DiclofenacFlex",
+    "drug_name": "Diclofenac",
+    "form": "Ointment",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0213",
+    "medicine_name": "OmeprazoleRapid",
+    "drug_name": "Omeprazole",
+    "form": "Ointment",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0214",
+    "medicine_name": "Salmeterol XT",
+    "drug_name": "Salmeterol",
+    "form": "Serum",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0215",
+    "medicine_name": "Escitalopram 250",
+    "drug_name": "Escitalopram",
+    "form": "Ointment",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0216",
+    "medicine_name": "Valacyclovir MD",
+    "drug_name": "Valacyclovir",
+    "form": "Cream",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0217",
+    "medicine_name": "Montelukast Plus",
+    "drug_name": "Montelukast",
+    "form": "Cream",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0218",
+    "medicine_name": "CetirizinePro",
+    "drug_name": "Cetirizine",
+    "form": "Powder",
+    "manufacturer": "CureGen"
+  },
+  {
+    "id": "MID0219",
+    "medicine_name": "BacitracinSafe",
+    "drug_name": "Bacitracin",
+    "form": "Lotion",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0220",
+    "medicine_name": "Salmeterol MD",
+    "drug_name": "Salmeterol",
+    "form": "Lotion",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0221",
+    "medicine_name": "BacitracinAdvance",
+    "drug_name": "Bacitracin",
+    "form": "Patch",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0222",
+    "medicine_name": "TiotropiumFlex",
+    "drug_name": "Tiotropium",
+    "form": "Tablet",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0223",
+    "medicine_name": "Metronidazole XT",
+    "drug_name": "Metronidazole",
+    "form": "Injection",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0224",
+    "medicine_name": "Mometasone MD",
+    "drug_name": "Mometasone",
+    "form": "Serum",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0225",
+    "medicine_name": "SertralineOne",
+    "drug_name": "Sertraline",
+    "form": "Drops",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0226",
+    "medicine_name": "DoxycyclineFlex",
+    "drug_name": "Doxycycline",
+    "form": "Ointment",
+    "manufacturer": "Apex Pharmaceuticals"
+  },
+  {
+    "id": "MID0227",
+    "medicine_name": "DiclofenacPro",
+    "drug_name": "Diclofenac",
+    "form": "Capsule",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0228",
+    "medicine_name": "HydrocortisoneSoft",
+    "drug_name": "Hydrocortisone",
+    "form": "Lotion",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0229",
+    "medicine_name": "Sertraline 250",
+    "drug_name": "Sertraline",
+    "form": "Capsule",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0230",
+    "medicine_name": "Allopurinol MD",
+    "drug_name": "Allopurinol",
+    "form": "Injection",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0231",
+    "medicine_name": "Sertraline 250",
+    "drug_name": "Sertraline",
+    "form": "Capsule",
+    "manufacturer": "Nova Health"
+  },
+  {
+    "id": "MID0232",
+    "medicine_name": "RanitidineCare",
+    "drug_name": "Ranitidine",
+    "form": "Powder",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0233",
+    "medicine_name": "Allopurinol SR",
+    "drug_name": "Allopurinol",
+    "form": "Cream",
+    "manufacturer": "Acme Pharma"
+  },
+  {
+    "id": "MID0234",
+    "medicine_name": "Warfarin 250",
+    "drug_name": "Warfarin",
+    "form": "Ointment",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0235",
+    "medicine_name": "EscitalopramRapid",
+    "drug_name": "Escitalopram",
+    "form": "Ointment",
+    "manufacturer": "Veridian Pharma"
+  },
+  {
+    "id": "MID0236",
+    "medicine_name": "Neomycin Plus",
+    "drug_name": "Neomycin",
+    "form": "Drops",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0237",
+    "medicine_name": "TramadolMax",
+    "drug_name": "Tramadol",
+    "form": "Patch",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0238",
+    "medicine_name": "TramadolPlus",
+    "drug_name": "Tramadol",
+    "form": "Cream",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0239",
+    "medicine_name": "NitroglycerinCare",
+    "drug_name": "Nitroglycerin",
+    "form": "Ointment",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0240",
+    "medicine_name": "MupirocinOne",
+    "drug_name": "Mupirocin",
+    "form": "Injection",
+    "manufacturer": "Healix"
+  },
+  {
+    "id": "MID0241",
+    "medicine_name": "Gabapentin SR",
+    "drug_name": "Gabapentin",
+    "form": "Tablet",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0242",
+    "medicine_name": "MetforminCare",
+    "drug_name": "Metformin",
+    "form": "Patch",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0243",
+    "medicine_name": "Amoxicillin ER",
+    "drug_name": "Amoxicillin",
+    "form": "Tablet",
+    "manufacturer": "Prime Pharmaceuticals"
+  },
+  {
+    "id": "MID0244",
+    "medicine_name": "Prednisone ER",
+    "drug_name": "Prednisone",
+    "form": "Capsule",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0245",
+    "medicine_name": "Levothyroxine MD",
+    "drug_name": "Levothyroxine",
+    "form": "Syrup",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0246",
+    "medicine_name": "AtorvastatinFlex",
+    "drug_name": "Atorvastatin",
+    "form": "Drops",
+    "manufacturer": "HealthCorp"
+  },
+  {
+    "id": "MID0247",
+    "medicine_name": "Budesonide MD",
+    "drug_name": "Budesonide",
+    "form": "Tablet",
+    "manufacturer": "MediLife"
+  },
+  {
+    "id": "MID0248",
+    "medicine_name": "Metronidazole SR",
+    "drug_name": "Metronidazole",
+    "form": "Injection",
+    "manufacturer": "Wellness Labs"
+  },
+  {
+    "id": "MID0249",
+    "medicine_name": "Mometasone SR",
+    "drug_name": "Mometasone",
+    "form": "Serum",
+    "manufacturer": "Sunrise Labs"
+  },
+  {
+    "id": "MID0250",
+    "medicine_name": "Nitroglycerin 500",
+    "drug_name": "Nitroglycerin",
+    "form": "Injection",
+    "manufacturer": "Nova Health"
+  }
+]
