@@ -10,7 +10,7 @@ import './styles/App.css';
 
 function App() {
   const [user, setUser] = useState(null); // tracks logged in user
-  const [activeModule, setActiveModule] = useState('dashboard');
+  const [activeModule, setActiveModule] = useState('inventory');
   const [cartItems, setCartItems] = useState([]);
   const [salesHistory, setSalesHistory] = useState([]);
 
