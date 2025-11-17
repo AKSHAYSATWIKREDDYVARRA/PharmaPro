@@ -124,3 +124,183 @@
   background: #415ff5;
   color: #fff;
 }
+/* Shared container style */
+.medicinelist-container, .cart-container, .billing-container, .sales-history-container {
+  max-width: 900px;
+  margin: 24px auto;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 30px rgba(65, 95, 245, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Table styles for all modules */
+.medicinelist-table, .cart-table, .billing-table, .sales-history-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  color: #27324a;
+  margin-bottom: 20px;
+}
+
+.medicinelist-table th, .cart-table th, .billing-table th, .sales-history-table th,
+.medicinelist-table td, .cart-table td, .billing-table td, .sales-history-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1.2px solid #e8eefc;
+}
+
+.medicinelist-table th, .cart-table th, .billing-table th, .sales-history-table th {
+  background-color: #ffe5d0;
+  color: #28324f;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.medicinelist-table tr:nth-child(even), .cart-table tr:nth-child(even),
+.billing-table tr:nth-child(even), .sales-history-table tr:nth-child(even) {
+  background: #fff3e3;
+}
+
+.medicinelist-table tr:hover, .cart-table tr:hover,
+.billing-table tr:hover, .sales-history-table tr:hover {
+  background-color: #ffe5c8;
+  transition: background-color 0.2s ease;
+}
+
+/* Buttons */
+button {
+  background: #415ff5;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+button:disabled {
+  background: #9da8ff;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #2a48cc;
+}
+
+/* Inputs */
+input[type="number"], .medicine-search-box {
+  width: 100px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1.5px solid #b2c2ee;
+  font-size: 1rem;
+  text-align: center;
+  margin-left: 8px;
+}
+
+.medicine-search-box {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+/* Discount Section */
+.discount-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.discount-section label {
+  font-weight: 600;
+  color: #415ff5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/* Total Summary (billing module totals) */
+.total-summary p {
+  font-size: 1.1rem;
+  color: #4a4a4a;
+  margin: 6px 0;
+}
+
+.total-summary p strong {
+  color: #28324f;
+  font-weight: 800;
+  font-size: 1.3rem;
+}
+
+/* Navbar Styles */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #274167;
+  padding: 12px 32px;
+  box-shadow: 0 3px 18px rgba(65, 95, 245, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.nav-logo {
+  font-size: 1.2em;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.03em;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.nav-btn {
+  font-size: 1em;
+  font-weight: 500;
+  color: #274167;
+  background: #f5f8fd;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 25px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px 0 #e3ebfb;
+  transition: background 0.18s, color 0.18s;
+}
+
+.nav-btn.active,
+.nav-btn:hover {
+  background: #415ff5;
+  color: #fff;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 720px) {
+  .medicinelist-container, .cart-container, .billing-container, .sales-history-container {
+    margin: 12px 12px;
+    padding: 18px;
+  }
+
+  .medicinelist-table th, .cart-table th, .billing-table th, .sales-history-table th,
+  .medicinelist-table td, .cart-table td, .billing-table td, .sales-history-table td {
+    padding: 10px 8px;
+    font-size: 0.95rem;
+  }
+
+  .discount-section {
+    flex-wrap: wrap;
+  }
+
+  input[type="number"], button {
+    width: 100%;
+  }
+}
+

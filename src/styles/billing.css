@@ -1,0 +1,124 @@
+.billing-container {
+  max-width: 900px;
+  margin: 24px auto;
+  background: white;
+  padding: 20px 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 30px rgba(65, 95, 245, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.billing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  color: #27324a;
+  margin-bottom: 20px;
+}
+
+.billing-table th,
+.billing-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1.2px solid #e8eefc;
+}
+
+.billing-table th {
+  background-color: #ffe5d0;
+  color: #28324f;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.billing-table tr:nth-child(even) {
+  background: #fff3e3;
+}
+
+.billing-table tr:hover {
+  background-color: #ffe5c8;
+  transition: background-color 0.2s ease;
+}
+
+.discount-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.discount-section label {
+  font-weight: 600;
+  color: #415ff5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.discount-section input[type="number"] {
+  width: 100px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1.5px solid #b2c2ee;
+  font-size: 1rem;
+}
+
+.total-summary p {
+  font-size: 1.1rem;
+  color: #4a4a4a;
+  margin: 6px 0;
+}
+
+.total-summary p strong {
+  color: #28324f;
+  font-weight: 800;
+  font-size: 1.3rem;
+}
+
+button {
+  background: #415ff5;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+button:disabled {
+  background: #9da8ff;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background: #2a48cc;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  .billing-container {
+    margin: 12px 12px;
+    padding: 18px;
+  }
+  
+  .billing-table th,
+  .billing-table td {
+    padding: 10px 8px;
+    font-size: 0.95rem;
+  }
+
+  .discount-section {
+    flex-wrap: wrap;
+  }
+  
+  .discount-section input[type="number"] {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+}
