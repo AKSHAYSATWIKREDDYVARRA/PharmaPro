@@ -1,15 +1,43 @@
 import React, { useState } from 'react';
 import MedicineList from './components/medicineList';
-import Medicine from './components/medicine';
+import Cart from './components/cart';
 import './styles/App.css';
 
 function App() {
   const [activeModule, setActiveModule] = useState('inventory');
+  const [cartItems, setCartItems] = useState([]);
+
+  // Cart logic (same as before)
+  const handleAddToCart = (medicine) => {
+    setCartItems((prev) => {
+      const found = prev.find((item) => item.id === medicine.id);
+      if (found) {
+        return prev.map((item) =>
+          item.id === medicine.id
+            ? { ...item, quantity: item.quantity + 1 }
+            : item
+        );
+      }
+      return [...prev, medicine];
+    });
+  };
+
+  const handleRemoveFromCart = (id) => {
+    setCartItems((prev) => prev.filter((item) => item.id !== id));
+  };
+
+  const handleUpdateQuantity = (id, newQuantity) => {
+    setCartItems((prev) =>
+      prev.map((item) =>
+        item.id === id ? { ...item, quantity: newQuantity } : item
+      )
+    );
+  };
 
   return (
     <div className="App">
       <nav className="navbar">
-        <div className="nav-logo">PharmaPro</div>
+        <span className="nav-logo">PharmaPro</span>
         <div className="nav-buttons">
           <button
             className={activeModule === 'inventory' ? 'nav-btn active' : 'nav-btn'}
@@ -18,17 +46,22 @@ function App() {
             Inventory
           </button>
           <button
-            className={activeModule === 'medicine' ? 'nav-btn active' : 'nav-btn'}
-            onClick={() => setActiveModule('medicine')}
+            className={activeModule === 'cart' ? 'nav-btn active' : 'nav-btn'}
+            onClick={() => setActiveModule('cart')}
           >
-            Medicine Editor
+            Cart
           </button>
-          {/* Future modules: Add more buttons here */}
-          {/* <button className="nav-btn" onClick={() => setActiveModule('sales')}>Sales</button> */}
+          {/* More buttons for future modules */}
         </div>
       </nav>
-      {activeModule === 'inventory' && <MedicineList />}
-      {activeModule === 'medicine' && <Medicine initialName="Paracetamol" />}
+      {activeModule === 'inventory' &&
+        <MedicineList onAddToCart={handleAddToCart} />}
+      {activeModule === 'cart' &&
+        <Cart
+          cartItems={cartItems}
+          onRemove={handleRemoveFromCart}
+          onUpdateQuantity={handleUpdateQuantity}
+        />}
     </div>
   );
 }

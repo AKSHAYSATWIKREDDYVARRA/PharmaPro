@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import medicineData from '../data/medicines_mock_250_with_cost.json';
 import '../styles/medicineList.css';
 
-function MedicineList() {
+function MedicineList({onAddToCart}) {
   const [medicines, setMedicines] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
   const [loading, setLoading] = useState(true);
@@ -45,6 +45,7 @@ function MedicineList() {
             <th>Form</th>
             <th>Manufacturer</th>
             <th>Cost (₹)</th>
+            <th>add</th>
           </tr>
         </thead>
         <tbody>
@@ -57,6 +58,14 @@ function MedicineList() {
                 <td>{med.form}</td>
                 <td>{med.manufacturer}</td>
                 <td>{med.cost}</td>
+                  <td>
+                <button onClick={() => onAddToCart({
+                  id: med.id,
+                  name: med.medicine_name,
+                  price: med.cost,
+                  quantity: 1,
+                })}>Add to Cart</button>
+                </td>
               </tr>
             ))
           ) : (

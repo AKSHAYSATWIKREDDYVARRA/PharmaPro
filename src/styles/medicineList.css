@@ -124,4 +124,115 @@
   background: #ffe5c8;
   transition: background 0.17s;
 }
+/* Shared container style */
+.medicinelist-container, .cart-container {
+  max-width: 900px;
+  margin: 24px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 30px 0 rgba(65,95,245,0.1), 0 0px 2px 0 rgba(0,0,0,0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Search box in Medicine List */
+.medicine-search-box {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1.5px solid #b2c2ee;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  background: #f5f8fd;
+  box-shadow: 0 1px 4px 0 rgba(106,129,255,0.08);
+  transition: border-color 0.2s ease-in-out;
+}
+
+.medicine-search-box:focus {
+  border-color: #415ff5;
+  outline: none;
+}
+
+/* Table styles for Medicine List and Cart */
+.medicinelist-table, .cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  color: #27324a;
+  overflow-x: auto;
+}
+
+.medicinelist-table th, .cart-table th, .medicinelist-table td, .cart-table td {
+  text-align: left;
+  padding: 14px 16px;
+  border-bottom: 1.2px solid #e8eefc;
+}
+
+/* Header row styling */
+.medicinelist-table th, .cart-table th {
+  background-color: #ffe5d0;
+  color: #28324f;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+/* Zebra striping effect */
+.medicinelist-table tr:nth-child(even), .cart-table tr:nth-child(even) {
+  background: #fff3e3;
+}
+
+.medicinelist-table tr:hover, .cart-table tr:hover {
+  background-color: #ffe5c8;
+  transition: background-color 0.2s ease;
+}
+
+/* Remove button style */
+.cart-table button {
+  padding: 6px 14px;
+  background-color: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.cart-table button:hover {
+  background-color: #cc0000;
+}
+
+/* Quantity input box */
+.cart-table input[type="number"] {
+  width: 60px;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1.5px solid #b2c2ee;
+  font-size: 1rem;
+  text-align: center;
+}
+
+/* Total row style in cart */
+.cart-table tfoot td {
+  font-weight: 700;
+  color: #415ff5;
+  font-size: 1.15rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 700px) {
+  .medicinelist-container, .cart-container {
+    margin: 12px 6px;
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .medicinelist-table th, .cart-table th, .medicinelist-table td, .cart-table td {
+    padding: 10px 8px;
+    font-size: 0.95rem;
+  }
+
+  .medicine-search-box, .cart-table input[type='number'] {
+    font-size: 0.9rem;
+  }
+}
 
